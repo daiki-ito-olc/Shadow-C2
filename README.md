@@ -168,6 +168,11 @@ and a ping-mimicry channel show none.
 | `server.py` | C2 server | `8a54e7cbf45365017e1f37969149b882` |
 | `client.py` | Implant | `b472175565babc0fa6bba3b1ce154d1a` |
 
+## Author
+[Daiki Ito](https://x.com/olc_felis)  
+[Ayato Shitomi](https://x.com/AyatoShitomi)  
+Masahiko Takenaka
+
 ## Notes
 
 - Tested on Python 3.10 / scapy 2.5+ in a Docker lab (4 hosts, 2 real router hops)
