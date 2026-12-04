@@ -167,6 +167,11 @@ ShadowTrace と ping 擬態チャネルは出ません。
 | `server.py` | C2 サーバ | `8a54e7cbf45365017e1f37969149b882` |
 | `client.py` | インプラント | `b472175565babc0fa6bba3b1ce154d1a` |
 
+## 著者
+[Daiki Ito](https://x.com/olc_felis)  
+[Ayato Shitomi](https://x.com/AyatoShitomi)  
+Masahiko Takenaka
+
 ## 備考
 
 - Python 3.10 / scapy 2.5+、Docker lab (4 ホスト・実ルータ 2 hop) で検証
